@@ -1,0 +1,21 @@
+# Python cache/env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Frontend build/deps
+frontend/node_modules/
+frontend/dist/
+
+# Local generated outputs
+backend/static/heatmaps/
+
+# Dataset (keep local, do not push)
+data/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
