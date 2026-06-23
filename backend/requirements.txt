@@ -1,0 +1,10 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+python-multipart>=0.0.20
+tensorflow>=2.20,<2.22
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+opencv-python-headless>=4.10
+matplotlib>=3.9
+scikit-learn>=1.5
+Pillow>=11.0
